@@ -29,7 +29,7 @@ The dashboard visualizes road accident data across multiple dimensions such as s
 - Daylight vs Darkness analysis
 
 ### Interactive Filters
-- Filter data by year, location, and day of the week
+- Filter data by year, Weather conditions.
 
 ### Linked Navigation
 - Clickable icons for seamless navigation within the dashboard
@@ -46,30 +46,10 @@ The dashboard visualizes road accident data across multiple dimensions such as s
 
 ---
 
-## 📂 **Data Setup**
-- Raw data stored in a clean sheet named `RoadAccidentData`
-- Named ranges and helper columns used for better analysis
-- Pivot Tables driving all visualizations
-
----
-
-## 📌 **How to Use**
-1. Open the Excel file.
-2. Explore the KPIs and charts for insights.
-3. Use slicers to filter data by year, day, or area.
-4. Click linked icons to navigate between sections.
-
----
-
 ## 🚀 **Future Improvements**
 - Integration with real-time data sources
 - Enhanced dashboards using Power BI or Tableau
 - Predictive modeling for risk assessment
-
----
-
-## 📬 **Contact**
-For questions or collaboration, feel free to connect or open an issue!
 
 ---
 
